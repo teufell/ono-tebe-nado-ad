@@ -13,7 +13,7 @@
 
 .header__links-list {
   display: flex;
-  gap: 32px;
+  gap: 33px;
   list-style-type: circle;
 }
 
@@ -37,13 +37,13 @@
   line-height: 1.35;
 }
 
-.address p {
-  max-width: 215px;
-}
-
 .header__address {
   justify-self: end;
   width: 100%;
+}
+
+.header__address p {
+  max-width: 215px;
 }
 
 .cover,
@@ -105,12 +105,14 @@
 }
 
 .cover__description-text {
-  word-spacing: 18px;
+  word-spacing: 19px;
 }
 
 .bet-button {
+  min-width: 256px;
   border: 1px solid currentColor;
-  padding: 11px 31px;
+  padding: 11px 30px;
+  line-height: 27px;
   text-transform: inherit;
   background: transparent;
   cursor: pointer;
@@ -191,7 +193,7 @@
   display: grid;
   grid-template-columns: 334px 1fr;
   gap: 25px;
-  margin: 120px 24px 0;
+  margin: 155px 24px 0;
 }
 
 .about__logo {
