@@ -5,34 +5,35 @@
 }
 
 body {
-  width: 1100px;
+  min-width: 1100px;
+  max-width: 1100px;
   margin: 0 auto;
-  font-family: Raleway, sans-serif;
+  color: #000;
+  font-family: Raleway, Arial, sans-serif;
+  background-color: #fff;
 }
 
 h1,
 h2,
 h3,
-h4,
-h5,
-h6,
 p,
-ul,
-ol,
-li,
-blockquote {
+ul {
   margin: 0;
   padding: 0;
 }
 
 a {
   color: inherit;
-}
-
-img {
-  width: 100%;
+  text-underline-offset: 0.18em;
 }
 
 button {
+  color: inherit;
   font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }

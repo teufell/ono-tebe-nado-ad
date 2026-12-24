@@ -1,10 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Оно тебе надо — аукцион вещей, в которые никто не верил</title>
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/style.css">
   </head>
-  <body></body>
+  <body id="top">
+    <header class="header">
+      <nav aria-label="Основное меню">
+        <ul class="header__links-list">
+          <li class="header__links-list-item_no-bullet">
+            <a class="menu-link_active" href="#top" aria-current="page">главная</a>
+          </li>
+          <li><a href="#lots">посмотреть лоты</a></li>
+          <li><a href="#about">об аукционе</a></li>
+        </ul>
+      </nav>
+      <a class="header__logo" href="#top">
+        <img src="./images/logo-black.svg" alt="Оно тебе надо" width="136" height="105">
+      </a>
+      <address class="address header__address">
+        <a href="tel:+99995555555">+9 999 555 5555</a>
+        <a href="mailto:info@sobaka.ge">info@sobaka.ge</a>
+        <p>наб. Принсенграхт 263-265, Амстердам</p>
+      </address>
+    </header>
+
+    <main>
+      <section class="cover" aria-labelledby="cover-title">
+        <div class="overlay" aria-hidden="true"></div>
+        <h1 class="cover__title" id="cover-title">
+          <span class="aligned-text">Оно</span>
+          <span class="aligned-text aligned-text_center">тебе</span>
+          <span class="aligned-text aligned-text_right">надо</span>
+        </h1>
+        <div class="cover__description">
+          <p class="cover__description-text">Аукцион вещей, в которые никто не верил</p>
+          <button class="bet-button" type="button">Сделать ставку</button>
+        </div>
+      </section>
+
+      <section class="lots" id="lots" aria-labelledby="lots-title">
+        <h2 class="lots__heading" id="lots-title">Лоты</h2>
+        <ul class="lots__card-list">
+          <li class="lots__card-list-item">
+            <a class="card-link" href="#film">
+              <article class="card card_type_film" id="film">
+                <div class="overlay" aria-hidden="true"></div>
+                <h3 class="card__title">Фильм режиссёра, который бросил киношколу</h3>
+                <p class="card__text">Режиссёру не поверили в начале карьеры. Теперь его фильм изучают в киношколах.</p>
+              </article>
+            </a>
+          </li>
+          <li class="lots__card-list-item">
+            <a class="card-link" href="#book">
+              <article class="card card_type_book" id="book">
+                <div class="overlay" aria-hidden="true"></div>
+                <h3 class="card__title">Книга, где описан один скучный день из жизни рекламного агента</h3>
+                <p class="card__text">Весь роман занимает один день, хотя на его чтение уйдёт куда больше. Сегодня эту книгу считают одним из главных произведений XX века.</p>
+              </article>
+            </a>
+          </li>
+          <li class="lots__card-list-item">
+            <a class="card-link" href="#picture">
+              <article class="card card_type_picture" id="picture">
+                <div class="overlay" aria-hidden="true"></div>
+                <h3 class="card__title">Картина, которую повторит даже пятилетний сын маминой подруги</h3>
+                <p class="card__text">На первый взгляд здесь всего несколько цветных фигур. Когда-то эту работу высмеивали, а теперь ради неё приходят в музей.</p>
+              </article>
+            </a>
+          </li>
+        </ul>
+        <a class="lots__look-more-link" href="#lots">посмотреть больше</a>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about__logo">
+          <img src="./images/logo-white.svg" alt="Оно тебе надо" width="148" height="114">
+        </div>
+        <div class="about__column">
+          <h2 class="about__title" id="about-title">Об аукционе</h2>
+          <div class="about__text">
+            <p>Мы собрали вещи, которые поначалу мало кто воспринимал всерьёз. Фильмы без перспектив, книги без читателей и картины, над которыми смеялись.</p>
+            <p>Со временем эти работы нашли свою публику и изменили представления о кино, литературе и живописи. Теперь у них есть место на нашем аукционе.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <address class="address">
+        <a href="tel:+99995555555">+9 999 555 5555</a>
+        <a href="mailto:info@sobaka.ge">info@sobaka.ge</a>
+        <p>наб. Принсенграхт 263-265, Амстердам</p>
+      </address>
+      <nav aria-label="Меню в подвале">
+        <ul class="footer__menu-list">
+          <li><a class="menu-link_active" href="#top" aria-current="page">главная</a></li>
+          <li><a href="#lots">посмотреть лоты</a></li>
+          <li><a href="#about">об аукционе</a></li>
+        </ul>
+      </nav>
+      <ul class="footer__social-list" aria-label="Социальные сети">
+        <li><a href="https://www.youtube.com/"><img src="./images/yt.svg" alt="YouTube" width="48" height="48"></a></li>
+        <li><a href="https://vk.com/"><img src="./images/vk.svg" alt="ВКонтакте" width="48" height="48"></a></li>
+        <li><a href="https://www.pinterest.com/"><img src="./images/pinterest.svg" alt="Pinterest" width="48" height="48"></a></li>
+      </ul>
+    </footer>
+  </body>
 </html>
